@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -34,7 +33,7 @@
     <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C9 6 6 9.5 6 13.5C6 17.6 8.7 20 12 20C15.3 20 18 17.6 18 13.5C18 9.5 15 6 12 2Z" stroke="#2F6D4C" stroke-width="1.6"/></svg>
     Koeltekaart Nederland
   </div>
-  <a class="back" href="./">← Terug naar de kaart</a>
+  <a class="back" href="./">← Terug naar het overzicht</a>
 </header>
 
 <main>
@@ -43,10 +42,10 @@
   <ul>
     <li><strong>Geen cookies, geen localStorage.</strong> De site onthoudt niets tussen bezoeken.</li>
     <li><strong>Geen analytics of advertentienetwerken.</strong> Er wordt niet gemeten wie de site bezoekt.</li>
-    <li><strong>Open-Meteo</strong> levert alleen actuele weerdata; je hebt er geen account voor nodig. Bij het laden van de kaartpagina wordt het weer opgehaald voor zes vaste plaatsen verspreid over Nederland, waarvan we het gemiddelde tonen; Open-Meteo ziet daarbij, zoals bij elk webverzoek, je IP-adres.</li>
+    <li><strong>Open-Meteo</strong> levert alleen actuele weerdata; je hebt er geen account voor nodig. Bij het laden van de overzichtspagina wordt het weer opgehaald voor zes vaste plaatsen verspreid over Nederland, waarvan we het gemiddelde tonen; Open-Meteo ziet daarbij, zoals bij elk webverzoek, je IP-adres.</li>
     <li><strong>Geen locatie en geen invoer.</strong> De site vraagt nooit om je locatie of andere gegevens; het zoekveld wordt alleen in je eigen browser gebruikt om de lijst te filteren.</li>
-    <li><strong>Kaartweergave</strong> gebruikt Leaflet, dat lokaal in de pagina is ingebed (geen extern verzoek naar een CDN). Alleen de kaarttegels zelf komen van OpenStreetMap/CARTO — dat is helaas niet te vermijden, want die beelden zijn te groot om in de pagina zelf op te nemen. Dit gebeurt zonder cookies of tracking-parameters; de tegelserver ziet wel je IP-adres, zoals bij elk webverzoek.</li>
-    <li><strong>Beveiliging</strong> — een Content-Security-Policy beperkt de kaartpagina tot alleen de kaarttegels van CARTO en het weer van Open-Meteo. Andere externe verzoeken worden geblokkeerd.</li>
+    <li><strong>Geen externe kaart.</strong> Het overzicht is tekst: er worden geen kaarttegels, afbeeldingen, lettertypen of scripts van externe servers geladen. Alleen het weer komt van Open-Meteo.</li>
+    <li><strong>Beveiliging</strong> — een Content-Security-Policy beperkt de overzichtspagina tot alleen het weer van Open-Meteo. Andere externe verzoeken worden geblokkeerd.</li>
   </ul>
   <div class="badge-row">
     <span class="badge">Naar ons weten geen cookiebanner nodig</span>
@@ -55,6 +54,6 @@
   </div>
 </main>
 
-<footer class="site"><a href="./">Terug naar de kaart</a></footer>
+<footer class="site"><a href="./">Terug naar het overzicht</a></footer>
 </body>
 </html>
