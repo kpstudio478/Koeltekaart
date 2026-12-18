@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Privacy van Koeltekaart Nederland — geen trackers, geen cookies.">
+<title>Privacy — Koeltekaart Nederland</title>
+<style>
+  :root { --bg:#F2F5EC; --panel:#FFFFFF; --ink:#17261D; --muted:#455a4d; --line:rgba(23,38,29,0.12); --forest:#2F6D4C; --water:#2E6F91; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height:1.5; }
+  a { color:var(--forest); }
+  :focus-visible { outline:3px solid var(--water); outline-offset:2px; }
+  header.site { display:flex; align-items:center; justify-content:space-between; padding:18px 32px; border-bottom:1px solid var(--line); background:var(--panel); }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:600; font-size:15px; letter-spacing:0.2px; }
+  .brand svg { width:22px; height:22px; flex:none; }
+  header.site a.back { font-size:13.5px; color:var(--muted); text-decoration:none; }
+  header.site a.back:hover { color:var(--ink); }
+  main { max-width:780px; margin:0 auto; padding:56px 32px; }
+  h1 { font-family:Georgia, "Iowan Old Style", "Times New Roman", serif; font-size:32px; line-height:1.15; margin:0 0 14px; }
+  p, ul { color:var(--muted); font-size:14.5px; margin:0 0 14px; }
+  ul { padding-left:20px; }
+  li { margin-bottom:6px; }
+  .badge-row { display:flex; gap:10px; flex-wrap:wrap; margin-top:6px; }
+  .badge { font-size:12px; padding:6px 12px; border-radius:999px; border:1px solid var(--line); color:var(--ink); background:var(--panel); }
+  footer.site { border-top:1px solid var(--line); padding:24px 32px 40px; text-align:center; color:var(--muted); font-size:12.5px; }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C9 6 6 9.5 6 13.5C6 17.6 8.7 20 12 20C15.3 20 18 17.6 18 13.5C18 9.5 15 6 12 2Z" stroke="#2F6D4C" stroke-width="1.6"/></svg>
+    Koeltekaart Nederland
+  </div>
+  <a class="back" href="./">← Terug naar de kaart</a>
+</header>
+
+<main>
+  <h1>Privacy — geen trackers, geen cookies</h1>
+  <p>Deze website houdt niets bij. Er wordt niets opgeslagen in je browser en er draait geen enkele analytics- of advertentiedienst mee. Concreet:</p>
+  <ul>
+    <li><strong>Geen cookies, geen localStorage.</strong> De site onthoudt niets tussen bezoeken.</li>
+    <li><strong>Geen analytics of advertentienetwerken.</strong> Er wordt niet gemeten wie de site bezoekt.</li>
+    <li><strong>Open-Meteo</strong> levert alleen actuele weerdata; je hebt er geen account voor nodig. Bij het laden van de kaartpagina wordt het weer opgehaald voor zes vaste plaatsen verspreid over Nederland, waarvan we het gemiddelde tonen; Open-Meteo ziet daarbij, zoals bij elk webverzoek, je IP-adres.</li>
+    <li><strong>Geen locatie en geen invoer.</strong> De site vraagt nooit om je locatie of andere gegevens; het zoekveld wordt alleen in je eigen browser gebruikt om de lijst te filteren.</li>
+    <li><strong>Kaartweergave</strong> gebruikt Leaflet, dat lokaal in de pagina is ingebed (geen extern verzoek naar een CDN). Alleen de kaarttegels zelf komen van OpenStreetMap/CARTO — dat is helaas niet te vermijden, want die beelden zijn te groot om in de pagina zelf op te nemen. Dit gebeurt zonder cookies of tracking-parameters; de tegelserver ziet wel je IP-adres, zoals bij elk webverzoek.</li>
+    <li><strong>Beveiliging</strong> — een Content-Security-Policy beperkt de kaartpagina tot alleen de kaarttegels van CARTO en het weer van Open-Meteo. Andere externe verzoeken worden geblokkeerd.</li>
+  </ul>
+  <div class="badge-row">
+    <span class="badge">Naar ons weten geen cookiebanner nodig</span>
+    <span class="badge">Geen accounts</span>
+    <span class="badge">Statische website</span>
+  </div>
+</main>
+
+<footer class="site"><a href="./">Terug naar de kaart</a></footer>
+</body>
+</html>
